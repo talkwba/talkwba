@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --font-sans: Arial, Helvetica, sans-serif; --font-display: Georgia, 'Times New Roman', serif; }
+* { box-sizing: border-box; }
+body { background: #fff; color: #132238; }
+a { text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid #1476d4; outline-offset: 3px; }
